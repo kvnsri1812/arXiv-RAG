@@ -1,4 +1,4 @@
-# arXiv-rag
+# arXiv-RAG
 
 <div align="center">
 
